@@ -43,8 +43,8 @@ const Dashboard: React.FC = () => {
     try {
       await approveDelegation(delegatedAmount);
       setAllowance(delegatedAmount);
-    } catch (e) {
-      setError("Failed to approve delegation.");
+    } catch (e: any) {
+      setError(e.message || "An unknown error occurred while approving the delegation.");
     } finally {
       setIsLoading(false);
     }
@@ -69,7 +69,7 @@ const Dashboard: React.FC = () => {
       setMarketCommentary(commentary);
 
     } catch (e: any) {
-      setError(e.message || "An error occurred during simulation.");
+      setError(e.message || "An unknown error occurred during the trade simulation.");
     } finally {
       setIsLoading(false);
     }

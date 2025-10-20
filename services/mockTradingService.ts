@@ -1,4 +1,3 @@
-
 import type { PerformanceRecord, TradeSimulationResult, Wallet } from '../types';
 
 // This file simulates the FastAPI backend and blockchain interaction.
@@ -33,8 +32,8 @@ export const simulateTradeAndRecord = async (
     throw new Error("Manager does not have sufficient allowance from the client.");
   }
   
-  // 2. Simulate trade logic (random return between -0.5% and +1.0%)
-  const tradeReturnPercent = Math.random() * 1.5 - 0.5; // -0.5 to +1.0
+  // 2. Simulate trade logic (random return between -5% and +8% for more variance)
+  const tradeReturnPercent = Math.random() * 13 - 5; // -5.0 to +8.0
   const netPnl = delegatedAmount * (tradeReturnPercent / 100);
   const newTvl = delegatedAmount + netPnl;
 
