@@ -1,0 +1,5 @@
+{
+  "name": "Delegated Trading Platform MVP",
+  "description": "A proof-of-concept frontend for a delegated trading platform. It simulates token delegation, trade execution, and on-chain performance tracking with AI-powered market commentary.",
+  "requestFramePermissions": []
+}
